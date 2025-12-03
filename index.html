@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>請求フォーム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>請求情報入力フォーム</h1>
+
+    <form id="invoiceForm">
+
+      <!-- 団体名 -->
+      <div class="field">
+        <label for="orgName">団体名（必須）</label>
+        <input id="orgName" type="text" required>
+      </div>
+
+      <!-- 請求種類 -->
+      <div class="field">
+        <label>請求の種類（必須）</label>
+        <div class="radio-group">
+          <label><input type="radio" name="billing" value="通常請求" required> 通常請求</label>
+          <label><input type="radio" name="billing" value="事後請求"> 事後請求</label>
+        </div>
+      </div>
+
+      <!-- 氏名 -->
+      <div class="field">
+        <label for="fullName">氏名（必須）</label>
+        <input id="fullName" type="text" required>
+      </div>
+
+      <!-- 購入物品 -->
+      <div class="field">
+        <label>購入物品（すべて必須）</label>
+
+        <table id="itemTable">
+          <thead>
+            <tr>
+              <th>購入物品</th>
+              <th>単価</th>
+              <th>個数</th>
+              <th>削除</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="text" class="itemName" required></td>
+              <td><input type="number" class="itemPrice" required></td>
+              <td><input type="number" class="itemQty" required></td>
+              <td><button type="button" class="deleteBtn">削除</button></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <button type="button" id="addRow">行を追加</button>
+      </div>
+
+      <button type="submit">送信</button>
+    </form>
+
+    <div id="output" class="result" style="display:none;"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

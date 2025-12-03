@@ -1,0 +1,98 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #f6f8fb;
+    padding: 24px;
+}
+
+.card {
+    max-width: 750px;
+    margin: 0 auto;
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d7dbe6;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 16px;
+}
+
+button {
+    background: #0b79ff;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button#addRow {
+    background: #4caf50;
+    margin-top: 8px;
+}
+
+button.deleteBtn {
+    background: #e74c3c;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+table th {
+    background: #f0f3fa;
+    font-weight: 600;
+}
+table td input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+  border-radius: 6px;  /* 丸みは残してOK */
+    border: 1px solid #d7dbe6;
+    font-size: 14px;
+}
+
+
+.result {
+    margin-top: 16px;
+    background: #eef5ff;
+    border: 1px solid #cddbff;
+    padding: 12px;
+    border-radius: 8px;
+}
